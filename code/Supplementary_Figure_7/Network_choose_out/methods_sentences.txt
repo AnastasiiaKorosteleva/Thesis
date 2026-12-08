@@ -1,0 +1,5 @@
+Of the 511 genomic features in the combined dataset, 506 were represented in the MutationProjector network. Following removal of the isolated node(s) FAM58A and TERC, 504 genes were retained for the primary network analysis. Tumours harboured a median of NA altered genes (IQR, NA-NA).
+
+Network performance was compared using the proportion of ambiguous clustering (PAC) and silhouette width. The MutationProjector network demonstrated the 3rd lowest PAC (0.114) and the 3rd highest mean silhouette width (0.208) of the 4 networks evaluated at K = 6, and was selected for the primary analysis.
+CAUTION: MutationProjector is not the sole best on both metrics (PAC rank 3, silhouette rank 3; lowest PAC: OmniPath; highest silhouette: Human interactome). Do not write 'demonstrated the best performance' - state both ranks, or justify the choice on the metric that actually favours it.
+

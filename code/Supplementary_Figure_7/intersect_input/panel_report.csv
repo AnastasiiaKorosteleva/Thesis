@@ -1,0 +1,6 @@
+"panel","n_genes","n_in_union","in_shared_set","used_for_intersection"
+"FMI",305,305,210,TRUE
+"MSK",424,422,210,TRUE
+"Hanover",291,290,210,TRUE
+"Canada",259,259,190,FALSE
+"Harvard",61,0,0,FALSE

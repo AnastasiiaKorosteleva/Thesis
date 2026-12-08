@@ -1,0 +1,181 @@
+"classifier","DNA_Cluster","Class","n"
+"STIM Class","KRAS_TP53","Desert-like",2
+"STIM Class","TP53_TERT","Desert-like",2
+"STIM Class","IDH1_ARID1A","Desert-like",3
+"STIM Class","FGFR2_BAP1","Desert-like",1
+"STIM Class","CDKN2A/B_MTAP","Desert-like",4
+"STIM Class","ARID1A_PBRM1","Desert-like",1
+"STIM Class","KRAS_TP53","Hepatic Stem-like",1
+"STIM Class","TP53_TERT","Hepatic Stem-like",6
+"STIM Class","IDH1_ARID1A","Hepatic Stem-like",7
+"STIM Class","FGFR2_BAP1","Hepatic Stem-like",13
+"STIM Class","CDKN2A/B_MTAP","Hepatic Stem-like",6
+"STIM Class","ARID1A_PBRM1","Hepatic Stem-like",7
+"STIM Class","KRAS_TP53","Immune Classical",5
+"STIM Class","TP53_TERT","Immune Classical",7
+"STIM Class","IDH1_ARID1A","Immune Classical",4
+"STIM Class","FGFR2_BAP1","Immune Classical",5
+"STIM Class","CDKN2A/B_MTAP","Immune Classical",10
+"STIM Class","ARID1A_PBRM1","Immune Classical",4
+"STIM Class","KRAS_TP53","Inflammatory Stroma",7
+"STIM Class","TP53_TERT","Inflammatory Stroma",5
+"STIM Class","IDH1_ARID1A","Inflammatory Stroma",1
+"STIM Class","FGFR2_BAP1","Inflammatory Stroma",1
+"STIM Class","CDKN2A/B_MTAP","Inflammatory Stroma",9
+"STIM Class","ARID1A_PBRM1","Inflammatory Stroma",1
+"STIM Class","KRAS_TP53","Tumor Classical",4
+"STIM Class","TP53_TERT","Tumor Classical",5
+"STIM Class","IDH1_ARID1A","Tumor Classical",1
+"STIM Class","FGFR2_BAP1","Tumor Classical",0
+"STIM Class","CDKN2A/B_MTAP","Tumor Classical",5
+"STIM Class","ARID1A_PBRM1","Tumor Classical",3
+"Bao iCCA class","KRAS_TP53","Inflammation",9
+"Bao iCCA class","TP53_TERT","Inflammation",12
+"Bao iCCA class","IDH1_ARID1A","Inflammation",4
+"Bao iCCA class","FGFR2_BAP1","Inflammation",2
+"Bao iCCA class","CDKN2A/B_MTAP","Inflammation",15
+"Bao iCCA class","ARID1A_PBRM1","Inflammation",2
+"Bao iCCA class","KRAS_TP53","Metabolism",4
+"Bao iCCA class","TP53_TERT","Metabolism",8
+"Bao iCCA class","IDH1_ARID1A","Metabolism",9
+"Bao iCCA class","FGFR2_BAP1","Metabolism",17
+"Bao iCCA class","CDKN2A/B_MTAP","Metabolism",9
+"Bao iCCA class","ARID1A_PBRM1","Metabolism",10
+"Bao iCCA class","KRAS_TP53",NA,6
+"Bao iCCA class","TP53_TERT",NA,5
+"Bao iCCA class","IDH1_ARID1A",NA,3
+"Bao iCCA class","FGFR2_BAP1",NA,1
+"Bao iCCA class","CDKN2A/B_MTAP",NA,10
+"Bao iCCA class","ARID1A_PBRM1",NA,4
+"Sia iCCA class","KRAS_TP53","Inflammation",4
+"Sia iCCA class","TP53_TERT","Inflammation",8
+"Sia iCCA class","IDH1_ARID1A","Inflammation",3
+"Sia iCCA class","FGFR2_BAP1","Inflammation",1
+"Sia iCCA class","CDKN2A/B_MTAP","Inflammation",10
+"Sia iCCA class","ARID1A_PBRM1","Inflammation",3
+"Sia iCCA class","KRAS_TP53","Proliferation",7
+"Sia iCCA class","TP53_TERT","Proliferation",12
+"Sia iCCA class","IDH1_ARID1A","Proliferation",10
+"Sia iCCA class","FGFR2_BAP1","Proliferation",16
+"Sia iCCA class","CDKN2A/B_MTAP","Proliferation",19
+"Sia iCCA class","ARID1A_PBRM1","Proliferation",10
+"Sia iCCA class","KRAS_TP53",NA,8
+"Sia iCCA class","TP53_TERT",NA,5
+"Sia iCCA class","IDH1_ARID1A",NA,3
+"Sia iCCA class","FGFR2_BAP1",NA,3
+"Sia iCCA class","CDKN2A/B_MTAP",NA,5
+"Sia iCCA class","ARID1A_PBRM1",NA,3
+"Sulpice iCCA Stroma","KRAS_TP53","Stroma",10
+"Sulpice iCCA Stroma","TP53_TERT","Stroma",9
+"Sulpice iCCA Stroma","IDH1_ARID1A","Stroma",6
+"Sulpice iCCA Stroma","FGFR2_BAP1","Stroma",9
+"Sulpice iCCA Stroma","CDKN2A/B_MTAP","Stroma",15
+"Sulpice iCCA Stroma","ARID1A_PBRM1","Stroma",6
+"Sulpice iCCA Stroma","KRAS_TP53",NA,9
+"Sulpice iCCA Stroma","TP53_TERT",NA,16
+"Sulpice iCCA Stroma","IDH1_ARID1A",NA,10
+"Sulpice iCCA Stroma","FGFR2_BAP1",NA,11
+"Sulpice iCCA Stroma","CDKN2A/B_MTAP",NA,19
+"Sulpice iCCA Stroma","ARID1A_PBRM1",NA,10
+"Andersen CCA class","KRAS_TP53","Cluster 1",1
+"Andersen CCA class","TP53_TERT","Cluster 1",1
+"Andersen CCA class","IDH1_ARID1A","Cluster 1",1
+"Andersen CCA class","FGFR2_BAP1","Cluster 1",4
+"Andersen CCA class","CDKN2A/B_MTAP","Cluster 1",1
+"Andersen CCA class","ARID1A_PBRM1","Cluster 1",0
+"Andersen CCA class","KRAS_TP53","Cluster 2",5
+"Andersen CCA class","TP53_TERT","Cluster 2",4
+"Andersen CCA class","IDH1_ARID1A","Cluster 2",0
+"Andersen CCA class","FGFR2_BAP1","Cluster 2",0
+"Andersen CCA class","CDKN2A/B_MTAP","Cluster 2",4
+"Andersen CCA class","ARID1A_PBRM1","Cluster 2",2
+"Andersen CCA class","KRAS_TP53",NA,13
+"Andersen CCA class","TP53_TERT",NA,20
+"Andersen CCA class","IDH1_ARID1A",NA,15
+"Andersen CCA class","FGFR2_BAP1",NA,16
+"Andersen CCA class","CDKN2A/B_MTAP",NA,29
+"Andersen CCA class","ARID1A_PBRM1",NA,14
+"Collisson PDAC class","KRAS_TP53","Classical",4
+"Collisson PDAC class","TP53_TERT","Classical",8
+"Collisson PDAC class","IDH1_ARID1A","Classical",1
+"Collisson PDAC class","FGFR2_BAP1","Classical",2
+"Collisson PDAC class","CDKN2A/B_MTAP","Classical",9
+"Collisson PDAC class","ARID1A_PBRM1","Classical",5
+"Collisson PDAC class","KRAS_TP53","Exocrine-like",1
+"Collisson PDAC class","TP53_TERT","Exocrine-like",6
+"Collisson PDAC class","IDH1_ARID1A","Exocrine-like",3
+"Collisson PDAC class","FGFR2_BAP1","Exocrine-like",1
+"Collisson PDAC class","CDKN2A/B_MTAP","Exocrine-like",5
+"Collisson PDAC class","ARID1A_PBRM1","Exocrine-like",2
+"Collisson PDAC class","KRAS_TP53","Quasi Mesenchymal",6
+"Collisson PDAC class","TP53_TERT","Quasi Mesenchymal",2
+"Collisson PDAC class","IDH1_ARID1A","Quasi Mesenchymal",0
+"Collisson PDAC class","FGFR2_BAP1","Quasi Mesenchymal",0
+"Collisson PDAC class","CDKN2A/B_MTAP","Quasi Mesenchymal",6
+"Collisson PDAC class","ARID1A_PBRM1","Quasi Mesenchymal",2
+"Collisson PDAC class","KRAS_TP53",NA,8
+"Collisson PDAC class","TP53_TERT",NA,9
+"Collisson PDAC class","IDH1_ARID1A",NA,12
+"Collisson PDAC class","FGFR2_BAP1",NA,17
+"Collisson PDAC class","CDKN2A/B_MTAP",NA,14
+"Collisson PDAC class","ARID1A_PBRM1",NA,7
+"Chiang HCC class","KRAS_TP53","Chr7polysomyclass",0
+"Chiang HCC class","TP53_TERT","Chr7polysomyclass",5
+"Chiang HCC class","IDH1_ARID1A","Chr7polysomyclass",0
+"Chiang HCC class","FGFR2_BAP1","Chr7polysomyclass",0
+"Chiang HCC class","CDKN2A/B_MTAP","Chr7polysomyclass",2
+"Chiang HCC class","ARID1A_PBRM1","Chr7polysomyclass",1
+"Chiang HCC class","KRAS_TP53","CTNNB1",3
+"Chiang HCC class","TP53_TERT","CTNNB1",1
+"Chiang HCC class","IDH1_ARID1A","CTNNB1",2
+"Chiang HCC class","FGFR2_BAP1","CTNNB1",3
+"Chiang HCC class","CDKN2A/B_MTAP","CTNNB1",8
+"Chiang HCC class","ARID1A_PBRM1","CTNNB1",1
+"Chiang HCC class","KRAS_TP53","Interferon",1
+"Chiang HCC class","TP53_TERT","Interferon",1
+"Chiang HCC class","IDH1_ARID1A","Interferon",0
+"Chiang HCC class","FGFR2_BAP1","Interferon",1
+"Chiang HCC class","CDKN2A/B_MTAP","Interferon",2
+"Chiang HCC class","ARID1A_PBRM1","Interferon",2
+"Chiang HCC class","KRAS_TP53","Proliferation",7
+"Chiang HCC class","TP53_TERT","Proliferation",7
+"Chiang HCC class","IDH1_ARID1A","Proliferation",5
+"Chiang HCC class","FGFR2_BAP1","Proliferation",2
+"Chiang HCC class","CDKN2A/B_MTAP","Proliferation",9
+"Chiang HCC class","ARID1A_PBRM1","Proliferation",4
+"Chiang HCC class","KRAS_TP53","Unannotated",2
+"Chiang HCC class","TP53_TERT","Unannotated",0
+"Chiang HCC class","IDH1_ARID1A","Unannotated",1
+"Chiang HCC class","FGFR2_BAP1","Unannotated",3
+"Chiang HCC class","CDKN2A/B_MTAP","Unannotated",1
+"Chiang HCC class","ARID1A_PBRM1","Unannotated",2
+"Chiang HCC class","KRAS_TP53",NA,6
+"Chiang HCC class","TP53_TERT",NA,11
+"Chiang HCC class","IDH1_ARID1A",NA,8
+"Chiang HCC class","FGFR2_BAP1",NA,11
+"Chiang HCC class","CDKN2A/B_MTAP",NA,12
+"Chiang HCC class","ARID1A_PBRM1",NA,6
+"Hoshida HCC class","KRAS_TP53","S1",10
+"Hoshida HCC class","TP53_TERT","S1",9
+"Hoshida HCC class","IDH1_ARID1A","S1",3
+"Hoshida HCC class","FGFR2_BAP1","S1",3
+"Hoshida HCC class","CDKN2A/B_MTAP","S1",7
+"Hoshida HCC class","ARID1A_PBRM1","S1",3
+"Hoshida HCC class","KRAS_TP53","S2",2
+"Hoshida HCC class","TP53_TERT","S2",4
+"Hoshida HCC class","IDH1_ARID1A","S2",5
+"Hoshida HCC class","FGFR2_BAP1","S2",6
+"Hoshida HCC class","CDKN2A/B_MTAP","S2",2
+"Hoshida HCC class","ARID1A_PBRM1","S2",2
+"Hoshida HCC class","KRAS_TP53","S3",5
+"Hoshida HCC class","TP53_TERT","S3",8
+"Hoshida HCC class","IDH1_ARID1A","S3",4
+"Hoshida HCC class","FGFR2_BAP1","S3",8
+"Hoshida HCC class","CDKN2A/B_MTAP","S3",11
+"Hoshida HCC class","ARID1A_PBRM1","S3",5
+"Hoshida HCC class","KRAS_TP53",NA,2
+"Hoshida HCC class","TP53_TERT",NA,4
+"Hoshida HCC class","IDH1_ARID1A",NA,4
+"Hoshida HCC class","FGFR2_BAP1",NA,3
+"Hoshida HCC class","CDKN2A/B_MTAP",NA,14
+"Hoshida HCC class","ARID1A_PBRM1",NA,6

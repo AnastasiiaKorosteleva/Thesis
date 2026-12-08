@@ -1,0 +1,2 @@
+"comparison","n_shared_genes","n_patients_clustered","n_patients_dropped","n_compared","K","n_iter","PAC","ARI","NMI","matched_agreement","cluster_sizes"
+"intersect_panel_vs_published",210,8740,28,8740,6,1000,0.185069559823229,0.647449733824593,0.668992833329693,0.741990846681922,"2938/1090/941/588/2444/739"
