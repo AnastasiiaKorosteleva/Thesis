@@ -1,0 +1,2 @@
+test,n,df,p_value
+subtype | age+sex+stage+cohort,107,4,0.005098974810642675

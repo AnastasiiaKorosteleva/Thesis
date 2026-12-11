@@ -1,0 +1,21 @@
+Cluster,v,n
+C1,Hepatic Stem-like,2
+C1,Immune Classical,5
+C1,Inflammatory Stroma,5
+C1,Tumor Classical,5
+C2,Desert-like,1
+C2,Hepatic Stem-like,27
+C2,Immune Classical,2
+C2,Inflammatory Stroma,2
+C2,Tumor Classical,3
+C3,Hepatic Stem-like,1
+C3,Immune Classical,21
+C3,Tumor Classical,1
+C4,Desert-like,1
+C4,Inflammatory Stroma,7
+C4,Tumor Classical,3
+C5,Desert-like,4
+C5,Hepatic Stem-like,4
+C5,Immune Classical,11
+C5,Inflammatory Stroma,6
+C5,Tumor Classical,2

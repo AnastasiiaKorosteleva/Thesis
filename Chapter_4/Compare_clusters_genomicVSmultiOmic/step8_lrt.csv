@@ -1,0 +1,3 @@
+"comparison","df","LR_p"
+"clinical -> clinical + cluster_gen",5,5.75e-06
+"clinical -> clinical + cluster_mo",4,6.76e-07

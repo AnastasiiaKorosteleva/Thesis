@@ -1,0 +1,20 @@
+check,value
+clinical rows,8989
+expression genes x samples,19168 x 191
+RNA samples found in clinical,191
+DNA patients x genes,8915 x 511
+cluster run,iCCA-sbiNBS_Ideker_full_GRN1000_HC_BETA_0.80_CL_5_cluster_assignments.csv
+clustered patients,183
+cluster sizes,C1=25 C2=59 C3=29 C4=27 C5=43
+clustered patients with RNA,183
+clustered patients with DNA,183
+ivosidenib-treated patients,8
+  DC / PD,3 / 5
+mIHC patients in both panels,138
+mIHC patients,138
+mIHC features,74
+mIHC patients also clustered,121
+patients with a slide ID in clinical,138
+IDH1-altered among clustered,35
+cluster x cohort chi-square p,0.0543
+cluster x cohort Cramer's V,0.225

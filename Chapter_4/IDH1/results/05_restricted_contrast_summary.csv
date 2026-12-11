@@ -1,0 +1,6 @@
+block,strategy,n_features_tested,n_nominal_p05,n_BH_q05,min_q
+RNA programmes,A  all 5 clusters (Kruskal-Wallis),19,12,11,2.6347888881255103e-11
+RNA programmes,"B  C2/C3 vs C5, all features",19,1,0,0.5179952320380635
+RNA programmes,"C  C2/C3 vs C5, 5 pre-specified features",5,0,0,0.3219003584441592
+mIHC,A  all 5 clusters (Kruskal-Wallis),74,7,0,0.22221544669314805
+mIHC,"B  C2/C3 vs C5, all features",74,0,0,0.9656002296821261

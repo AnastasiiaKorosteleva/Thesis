@@ -1,0 +1,4 @@
+modality,n_features,subtype_adds,ifn_adds,median_R2_IFN,median_R2_cluster
+CLIN,3,1,1,0.029,0.1
+DNA,50,10,1,0.007,0.065
+mIHC,74,1,9,0.013,0.043

@@ -1,0 +1,8 @@
+"set","model","n","events","df","C_index","C_se","AIC","logtest_p"
+"all_paired","cluster_gen",183,136,5,0.613,0.026,1182.5,0.0135
+"all_paired","cluster_mo",183,136,4,0.602,0.024,1180.6,0.00668
+"complete_clinical","clinical",116,104,5,0.626,0.029,819.6,0.0166
+"complete_clinical","cluster_gen",116,104,5,0.645,0.028,814.3,0.00185
+"complete_clinical","cluster_mo",116,104,4,0.615,0.026,815.5,0.00306
+"complete_clinical","clinical + cluster_gen",116,104,10,0.721,0.026,797.5,1.48e-06
+"complete_clinical","clinical + cluster_mo",116,104,9,0.719,0.026,793.4,2.49e-07

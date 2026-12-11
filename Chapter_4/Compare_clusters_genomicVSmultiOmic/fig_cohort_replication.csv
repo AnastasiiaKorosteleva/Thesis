@@ -1,0 +1,13 @@
+"Cluster","gene","subset","n_alt","n_wt","HR","p"
+"2","TP53","all",85,83,2.66,4.41e-07
+"2","TP53","multi-omic cohorts",25,21,2.28,0.0287
+"2","TP53","other cohorts",60,62,2.83,4.37e-06
+"2","TERT","all",25,143,2.31,0.000607
+"2","TERT","multi-omic cohorts",4,42,NA,NA
+"2","TERT","other cohorts",21,101,2.21,0.00357
+"5","TP53","all",22,99,2.71,5.2e-05
+"5","TP53","multi-omic cohorts",11,47,2.79,0.00433
+"5","TP53","other cohorts",11,52,2.65,0.00464
+"5","TERT","all",4,117,NA,NA
+"5","TERT","multi-omic cohorts",2,56,NA,NA
+"5","TERT","other cohorts",2,61,NA,NA
